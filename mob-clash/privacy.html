@@ -1,0 +1,686 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/R&L Symbol.svg" />
+  <link rel="apple-touch-icon" href="/R&L Symbol.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oxanium:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <title>Privacy Policy · Mob Clash</title>
+  <meta name="description" content="Privacy Policy for Mob Clash by Ridge &amp; Lasso Studio." />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #fbf9f9;
+      --surface-2: #f3f0f0;
+      --dark: #09090b;
+      --border: #e6e3e3;
+      --border-dark: rgba(255, 255, 255, 0.14);
+      --text: #18181b;
+      --text-body: #34343a;
+      --muted: #666670;
+      --accent: #e6001a;
+      --accent-hover: #c90017;
+      --font-display: "Oxanium", system-ui, sans-serif;
+      --font-body: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --radius-lg: 14px;
+      --radius-pill: 999px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text-body);
+      font-family: var(--font-body);
+      font-size: 15px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .hero-wrap {
+      position: relative;
+      background: var(--dark);
+      color: #ffffff;
+      overflow: hidden;
+      background-image:
+        radial-gradient(ellipse 65% 55% at 50% 105%, rgba(230, 0, 26, 0.34) 0%, rgba(230, 0, 26, 0.1) 45%, transparent 72%),
+        linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 100% 100%, 44px 44px, 44px 44px;
+    }
+    .topbar {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      position: relative;
+      z-index: 2;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+    }
+    .brand img {
+      height: 44px;
+      width: auto;
+      display: block;
+      filter: invert(1) brightness(100);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+    .nav-links a {
+      color: rgba(255, 255, 255, 0.72);
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+    .nav-links a:hover { color: #ffffff; text-decoration: none; }
+    .btn-contact {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--accent);
+      color: #ffffff;
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 11px 22px;
+      border-radius: var(--radius-pill);
+      text-decoration: none;
+      transition: background 0.15s ease;
+      white-space: nowrap;
+    }
+    .btn-contact:hover { background: var(--accent-hover); text-decoration: none; }
+    .hero {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 40px 24px 64px;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+    }
+    .hero-watermark {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(4.2rem, 13vw, 8.5rem);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.04);
+      pointer-events: none;
+      user-select: none;
+      z-index: -1;
+    }
+    .eyebrow {
+      margin: 0 0 8px;
+      font-family: var(--font-display);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .hero h1 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(2rem, 5vw, 3.25rem);
+      letter-spacing: -0.01em;
+      line-height: 1.1;
+      text-transform: uppercase;
+      color: #ffffff;
+    }
+    .hero-meta {
+      margin: 12px 0 0;
+      font-size: 0.84rem;
+      color: rgba(255, 255, 255, 0.56);
+    }
+    .pill-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin: 28px 0 0;
+    }
+    .pill-nav a {
+      display: inline-flex;
+      align-items: center;
+      padding: 9px 20px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-dark);
+      background: rgba(255, 255, 255, 0.03);
+      color: rgba(255, 255, 255, 0.75);
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: all 0.15s ease;
+    }
+    .pill-nav a:hover {
+      border-color: rgba(255, 255, 255, 0.35);
+      color: #ffffff;
+      text-decoration: none;
+    }
+    .pill-nav a.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 48px 24px 72px;
+    }
+    .lead-box {
+      position: relative;
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 44px;
+      padding: 12px 0;
+    }
+    .lead-watermark {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(3.5rem, 11vw, 7rem);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: rgba(24, 24, 27, 0.045);
+      pointer-events: none;
+      user-select: none;
+      z-index: 0;
+    }
+    .lead-box p {
+      position: relative;
+      z-index: 1;
+      margin: 0;
+      font-size: 1.02rem;
+      color: var(--muted);
+      line-height: 1.75;
+    }
+    .doc-grid {
+      display: grid;
+      grid-template-columns: 260px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    .toc-card {
+      position: sticky;
+      top: 24px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    }
+    .toc-title {
+      margin: 0 0 14px;
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .toc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .toc-list a {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      font-size: 0.84rem;
+      color: var(--text-body);
+      text-decoration: none;
+      padding: 3px 0;
+      transition: color 0.15s ease;
+    }
+    .toc-list a:hover { color: var(--accent); text-decoration: none; }
+    .toc-num {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.75rem;
+      color: var(--accent);
+      min-width: 20px;
+    }
+    .sections {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .section-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px 28px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.025);
+      scroll-margin-top: 24px;
+    }
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 14px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .sec-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--accent);
+      color: #ffffff;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.78rem;
+      letter-spacing: 0.04em;
+      padding: 4px 9px;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+    .section-head h2 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 1.08rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--text);
+    }
+    .section-card p { margin: 0 0 12px; }
+    .section-card p:last-child { margin-bottom: 0; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.85em;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 5px;
+      color: var(--text);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      margin: 12px 0;
+    }
+    th, td {
+      text-align: left;
+      vertical-align: top;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      background: var(--surface);
+    }
+    details {
+      margin-top: 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      padding: 10px 14px;
+    }
+    summary {
+      cursor: pointer;
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    pre {
+      margin: 12px 0 0;
+      padding: 14px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      white-space: pre-wrap;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.78rem;
+      line-height: 1.55;
+      color: var(--text-body);
+      overflow-x: auto;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 44px 24px 32px;
+    }
+    .footer-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .footer-top {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 28px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+    .footer-brand img {
+      height: 36px;
+      width: auto;
+      display: block;
+      margin-bottom: 12px;
+    }
+    .footer-brand p {
+      margin: 0;
+      font-size: 0.84rem;
+      color: var(--muted);
+      max-width: 280px;
+    }
+    .footer-col h3 {
+      margin: 0 0 10px;
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text);
+    }
+    .footer-col ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .footer-col a {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+    .footer-col a:hover { color: var(--accent); }
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-top: 20px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .footer-legal {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+    .footer-legal a { color: var(--muted); }
+    .footer-legal a:hover { color: var(--accent); }
+    @media (max-width: 820px) {
+      .nav-links { display: none; }
+      .doc-grid { grid-template-columns: 1fr; }
+      .toc-card { position: static; }
+      .footer-top { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 520px) {
+      .topbar { padding: 16px 18px; }
+      .brand img { height: 34px; }
+      .section-card { padding: 20px 18px; }
+      .footer-top { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="hero-wrap">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Ridge &amp; Lasso Studio — Home">
+        <img src="/R&amp;L Name.svg" alt="Ridge &amp; Lasso Studio" />
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="/#about">About</a>
+        <a href="/#apps">Apps</a>
+        <a href="/#games">Games</a>
+        <a href="/#connect">Connect</a>
+      </nav>
+      <a class="btn-contact" href="/#connect">Contact →</a>
+    </header>
+
+    <div class="hero">
+      <div class="hero-watermark" aria-hidden="true">PRIVACY</div>
+      <p class="eyebrow">Mob Clash</p>
+      <h1>Privacy Policy</h1>
+      <p class="hero-meta">Last updated 3 December 2026</p>
+      <nav class="pill-nav" aria-label="Mob Clash legal documents">
+        <a href="/mob-clash/terms.html">Terms of Service</a>
+        <a href="/mob-clash/privacy.html" class="active">Privacy Policy</a>
+        <a href="/mob-clash/licenses.html">Licenses</a>
+      </nav>
+    </div>
+  </div>
+
+  <main class="container">
+    <div class="lead-box">
+      <div class="lead-watermark" aria-hidden="true">PRIVACY</div>
+      <p>This policy describes how Mob Clash handles information. In short: your progress stays on your phone; ads, purchases, and usage and crash statistics (Firebase) are provided by Google; and we never sell your data.</p>
+    </div>
+
+    <div class="doc-grid">
+      <aside class="toc-card" aria-label="On this page">
+        <p class="toc-title">On this page</p>
+        <ol class="toc-list">
+          <li><a href="#s1"><span class="toc-num">01</span>Who we are</a></li>
+          <li><a href="#s2"><span class="toc-num">02</span>Data that stays on your device</a></li>
+          <li><a href="#s3"><span class="toc-num">03</span>Data handled by Google services in the Game</a></li>
+          <li><a href="#s4"><span class="toc-num">04</span>Ads and your choices</a></li>
+          <li><a href="#s5"><span class="toc-num">05</span>Purchases</a></li>
+          <li><a href="#s6"><span class="toc-num">06</span>Emails you send us</a></li>
+          <li><a href="#s7"><span class="toc-num">07</span>Legal bases (EEA and UK)</a></li>
+          <li><a href="#s8"><span class="toc-num">08</span>Sharing and selling</a></li>
+          <li><a href="#s9"><span class="toc-num">09</span>Children</a></li>
+          <li><a href="#s10"><span class="toc-num">10</span>Retention</a></li>
+          <li><a href="#s11"><span class="toc-num">11</span>International transfers and security</a></li>
+          <li><a href="#s12"><span class="toc-num">12</span>Your rights</a></li>
+          <li><a href="#s13"><span class="toc-num">13</span>Changes to this policy</a></li>
+          <li><a href="#s14"><span class="toc-num">14</span>Contact</a></li>
+        </ol>
+      </aside>
+
+      <div class="sections">
+        <section class="section-card" id="s1">
+          <div class="section-head">
+            <span class="sec-badge">01</span>
+            <h2>Who we are</h2>
+          </div>
+          <p>Mob Clash (the “Game”, Android package <code>com.randlstudio.mobclash</code>) is made by Ridge &amp; Lasso Studio, an independent developer based in India (“we”, “us”). This policy explains what data the Game handles and why.</p>
+        </section>
+
+        <section class="section-card" id="s2">
+          <div class="section-head">
+            <span class="sec-badge">02</span>
+            <h2>Data that stays on your device</h2>
+          </div>
+          <p>Your progress (level, coins, gems, upgrades, unlocked runners, settings such as sound and vibration) is saved only on your device. We do not run our own servers and do not receive this data. Uninstalling the Game deletes it.</p>
+        </section>
+
+        <section class="section-card" id="s3">
+          <div class="section-head">
+            <span class="sec-badge">03</span>
+            <h2>Data handled by Google services in the Game</h2>
+          </div>
+          <p>The Game uses these Google services, which may collect data under their own policies:</p>
+<table><tr><th>Service</th><th>Purpose</th><th>Data</th></tr>
+<tr><td>Google Mobile Ads (AdMob)</td><td>Showing ads: banner at the bottom of the screen, full-screen ads between levels, and optional rewarded ads</td><td>Advertising ID, device and app information, approximate location from IP, ad interactions</td></tr>
+<tr><td>Google User Messaging Platform</td><td>Asking for and storing ad consent where the law requires it</td><td>Consent choices, device information</td></tr>
+<tr><td>Firebase Analytics</td><td>Understanding how the Game is played (levels started and finished, upgrades, ad and purchase events) to improve it</td><td>App instance ID, device information, in-game events</td></tr>
+<tr><td>Firebase Remote Config</td><td>Tuning game balance without an update</td><td>App instance ID</td></tr>
+<tr><td>Firebase Crashlytics</td><td>Finding and fixing crashes</td><td>Crash logs, device state at crash, app instance ID</td></tr>
+<tr><td>Google Play Billing</td><td>Processing the optional No-Ads purchase</td><td>Purchase receipt (we never see your payment details)</td></tr></table>
+<p>Google privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. How Google uses data from partner apps: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+        </section>
+
+        <section class="section-card" id="s4">
+          <div class="section-head">
+            <span class="sec-badge">04</span>
+            <h2>Ads and your choices</h2>
+          </div>
+          <p>The Game shows a banner ad at the bottom of the screen and a full-screen ad after levels. Rewarded ads (extra coins, free upgrades, free skins, bonus gates) are always optional. Where required (for example in the EEA and UK), you are asked for consent before personalised ads are shown; you can change this any time from Settings &gt; Privacy Options. You can also reset or delete your Advertising ID in your Android settings. The one-time No-Ads purchase removes the banner and between-level ads; optional rewarded ads stay available.</p>
+        </section>
+
+        <section class="section-card" id="s5">
+          <div class="section-head">
+            <span class="sec-badge">05</span>
+            <h2>Purchases</h2>
+          </div>
+          <p>Purchases are handled by Google Play. We only receive confirmation that a purchase was made so we can turn off ads. Use "Restore purchases" in Settings to restore it on a new device with the same Google account.</p>
+        </section>
+
+        <section class="section-card" id="s6">
+          <div class="section-head">
+            <span class="sec-badge">06</span>
+            <h2>Emails you send us</h2>
+          </div>
+          <p>If you email us, we use your email address and message only to reply, and delete them when no longer needed.</p>
+        </section>
+
+        <section class="section-card" id="s7">
+          <div class="section-head">
+            <span class="sec-badge">07</span>
+            <h2>Legal bases (EEA and UK)</h2>
+          </div>
+          <p>Personalised ads: your consent. Analytics and crash reporting: our legitimate interest in keeping the Game working and improving it. Purchases: performance of a contract.</p>
+        </section>
+
+        <section class="section-card" id="s8">
+          <div class="section-head">
+            <span class="sec-badge">08</span>
+            <h2>Sharing and selling</h2>
+          </div>
+          <p>We do not sell personal data. Data is shared only with the Google services listed above for the purposes listed.</p>
+        </section>
+
+        <section class="section-card" id="s9">
+          <div class="section-head">
+            <span class="sec-badge">09</span>
+            <h2>Children</h2>
+          </div>
+          <p>The Game is not directed at children under 13 and is not designed for the Google Play Families program. We do not knowingly collect personal data from children. If you believe a child has provided data, contact us and we will help remove it.</p>
+        </section>
+
+        <section class="section-card" id="s10">
+          <div class="section-head">
+            <span class="sec-badge">10</span>
+            <h2>Retention</h2>
+          </div>
+          <p>Firebase Analytics data is kept for up to 14 months; crash reports for up to 90 days; on-device data until you uninstall. Google services keep data according to their own policies.</p>
+        </section>
+
+        <section class="section-card" id="s11">
+          <div class="section-head">
+            <span class="sec-badge">11</span>
+            <h2>International transfers and security</h2>
+          </div>
+          <p>Google may process data in countries other than yours, with safeguards described in its policies. Data is sent over encrypted connections.</p>
+        </section>
+
+        <section class="section-card" id="s12">
+          <div class="section-head">
+            <span class="sec-badge">12</span>
+            <h2>Your rights</h2>
+          </div>
+          <p>Depending on where you live, you may have the right to access, correct, delete or object to processing of your data, and to withdraw consent. Because we do not hold identifiable data ourselves, most requests are handled through Google's tools; email us and we will help. Indian users have rights under the Digital Personal Data Protection Act, 2023.</p>
+        </section>
+
+        <section class="section-card" id="s13">
+          <div class="section-head">
+            <span class="sec-badge">13</span>
+            <h2>Changes to this policy</h2>
+          </div>
+          <p>We may update this policy. The date at the top shows the latest version; important changes will be noted in the Game's store listing.</p>
+        </section>
+
+        <section class="section-card" id="s14">
+          <div class="section-head">
+            <span class="sec-badge">14</span>
+            <h2>Contact</h2>
+          </div>
+          <p>Ridge &amp; Lasso Studio<br>Email: <a href="mailto:ridgeandlassostudio@gmail.com">ridgeandlassostudio@gmail.com</a></p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="/R&amp;L Name.svg" alt="Ridge &amp; Lasso Studio" />
+          <p>Ridge &amp; Lasso Studio is an independent game and app developer in India.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Apps</h3>
+          <ul>
+            <li><a href="/hyper-focus/privacy.html">Hyper Focus</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Games</h3>
+          <ul>
+            <li><a href="/arrow-out/privacy.html">Arrow Out 2D</a></li>
+            <li><a href="/arrow-out-3d/privacy.html">Arrow Out 3D</a></li>
+            <li><a href="/merge-dash/privacy.html">Merge Dash</a></li>
+            <li><a href="/mob-clash/privacy.html">Mob Clash</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Studio</h3>
+          <ul>
+            <li><a href="/#about">About Us</a></li>
+            <li><a href="/#connect">Connect</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Ridge &amp; Lasso Studio</span>
+        <div class="footer-legal">
+          <a href="/mob-clash/terms.html">Terms of Service</a>
+          <a href="/mob-clash/privacy.html">Privacy Policy</a>
+          <a href="/mob-clash/licenses.html">Licenses</a>
+          <a href="mailto:ridgeandlassostudio@gmail.com">ridgeandlassostudio@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
