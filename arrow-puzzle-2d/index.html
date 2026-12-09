@@ -54,6 +54,12 @@ main{position:relative;padding:70px 0 40px}
 .docs{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 .docs a{padding:8px 16px;border-radius:999px;border:1px solid var(--border);font:600 .7rem var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--text);text-decoration:none;transition:border-color .2s}
 .docs a:hover{border-color:var(--text)}
+.shots-wrap{position:relative}
+.shots-nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid var(--border);background:rgba(255,255,255,.92);color:var(--text);font:700 1.3rem/1 var(--display);cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.12);z-index:2;transition:background .2s,opacity .2s}
+.shots-nav:hover{background:#fff;border-color:var(--text)}
+.shots-nav[disabled]{opacity:0;pointer-events:none}
+.shots-nav.prev{left:-14px}.shots-nav.next{right:-14px}
+@media (max-width:860px){.shots-nav.prev{left:4px}.shots-nav.next{right:4px}}
 footer{border-top:1px solid var(--border);margin-top:60px;padding:28px 0 40px;text-align:center;color:var(--muted);font-size:.8rem}
 footer a{color:var(--muted)}
 @media (max-width:860px){.grid{grid-template-columns:1fr}nav.top .links{display:none}.shots img{height:380px}}
@@ -84,6 +90,8 @@ footer a{color:var(--muted)}
 <main>
   <div class="wrap">
     <img class="feature" src="/arrow-puzzle-2d/feature.jpg" alt="Arrow Puzzle 2D-Tap Out Escape feature graphic">
+    <div class="shots-wrap">
+    <button class="shots-nav prev" aria-label="Previous screenshots">&lt;</button>
     <div class="shots">
       <img src="/arrow-puzzle-2d/01-rocket.jpg" alt="Tap arrows to clear the board">
       <img src="/arrow-puzzle-2d/02-paths.jpg" alt="Arrow Paths show where each arrow goes">
@@ -93,6 +101,8 @@ footer a{color:var(--muted)}
       <img src="/arrow-puzzle-2d/06-dark.jpg" alt="Picture puzzles">
       <img src="/arrow-puzzle-2d/07-awards.jpg" alt="Achievements and medals">
       <img src="/arrow-puzzle-2d/08-wood.jpg" alt="Light, Dark, Old paper and Wood themes">
+    </div>
+    <button class="shots-nav next" aria-label="Next screenshots">&gt;</button>
     </div>
 
     <div class="grid">
@@ -123,5 +133,12 @@ footer a{color:var(--muted)}
   </div>
 </main>
 <footer><div class="wrap">© 2026 Ridge &amp; Lasso Studio · <a href="mailto:ridgeandlassostudio@gmail.com">ridgeandlassostudio@gmail.com</a></div></footer>
+<script>
+(function(){var w=document.querySelector('.shots-wrap');if(!w)return;var s=w.querySelector('.shots'),p=w.querySelector('.prev'),n=w.querySelector('.next');
+function step(){var i=s.querySelector('img');return i?i.getBoundingClientRect().width+16:300}
+function upd(){p.disabled=s.scrollLeft<=4;n.disabled=s.scrollLeft+s.clientWidth>=s.scrollWidth-4}
+p.onclick=function(){s.scrollBy({left:-step(),behavior:'smooth'})};n.onclick=function(){s.scrollBy({left:step(),behavior:'smooth'})};
+s.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);window.addEventListener('load',upd);upd();})();
+</script>
 </body>
 </html>
