@@ -468,7 +468,7 @@
   <main class="container">
     <div class="lead-box">
       <div class="lead-watermark" aria-hidden="true">PRIVACY</div>
-      <p>Hyper Focus: Minimalist Launcher is built around local-first privacy. Your app usage stats, foreground app detection (Accessibility / Deep Block), held notifications, schedules, favorites, and settings stay on your device and are never uploaded or sold. The only data that leaves your phone is an approximate location for the optional weather widget, described below.</p>
+      <p>Hyper Focus: Minimalist Launcher is built around local-first privacy. Your app usage stats, foreground app detection (Accessibility / Deep Block), held notifications, schedules, favorites, and settings stay on your device and are never uploaded or sold. The only data that leaves your phone is an approximate location for the optional weather widget and a small licence check (a hashed device identifier, a Google Play Integrity token and your Play purchase tokens), both described below.</p>
     </div>
 
     <div class="doc-grid">
@@ -504,7 +504,7 @@
             <span class="sec-badge">02</span>
             <h2>On-device data</h2>
           </div>
-          <p>We do not operate user accounts, cloud sync servers, or remote analytics databases for Hyper Focus. Apart from the weather request described below, all information processed by the App stays on your device:</p>
+          <p>We do not operate user accounts, cloud sync servers, or remote analytics databases for Hyper Focus. Apart from the weather request and the licence check described below, all information processed by the App stays on your device:</p>
           <ul>
             <li><strong>App usage stats:</strong> Screen-time totals, daily usage summaries, and app time limits are read and calculated locally on your phone.</li>
             <li><strong>Foreground app detection (Accessibility / Deep Block):</strong> Active app checks for Deep Block, mindful pauses, and focus rules happen locally in real time and are never recorded to remote servers.</li>
@@ -565,6 +565,13 @@
           <p>Paid plans, pro unlocks, or subscriptions in Hyper Focus are handled directly by <strong>Google Play Billing</strong>. Payment methods, billing addresses, taxes, and receipts are processed by Google under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google’s Privacy Policy</a>.</p>
           <p>We never receive, access, or store your payment card numbers, UPI details, or bank information. The App receives only purchase verification and entitlement status from Google Play.</p>
           <p>The free-trial start date and your plan status are stored on your device so the App knows whether to unlock paid features.</p>
+          <p><strong>Licence check.</strong> To protect paid plans and the free trial from abuse, the App periodically (at most every few hours) sends the following to our licence server, which runs on <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare Workers</a>:</p>
+          <ul>
+            <li><strong>A hashed device identifier:</strong> a one-way SHA-256 hash of your device's Android ID for this app. We cannot turn it back into the original ID, and it is not linked to your name, email or Google account.</li>
+            <li><strong>A Google Play Integrity token:</strong> Google's signed statement on whether this copy of the App was installed from Google Play and is unmodified. We pass it to Google's Play Integrity API to read the result.</li>
+            <li><strong>Your Google Play purchase tokens</strong> (if you bought a plan): we pass them to Google's Play Developer API to confirm the purchase is real and still active.</li>
+          </ul>
+          <p>We store only the hashed device identifier and the date it was first seen, so a free trial is offered once per device. Integrity results and purchase tokens are checked in real time and not stored. This data is used only for licensing and fraud prevention, never for advertising, tracking or profiling, and is not sold or shared with anyone else.</p>
         </section>
 
         <section class="section-card" id="s5">
@@ -590,6 +597,7 @@
           </div>
           <p>Because all launcher data (usage caches, held notifications, schedules, favorites, and settings) resides locally on your device, you control it directly. You can clear app data in Android Settings, revoke optional permissions, or uninstall the App to delete all local data permanently.</p>
           <p>Support emails are kept only as long as necessary to address your request or comply with legal requirements, and you may ask us to delete your email correspondence at any time.</p>
+          <p>The hashed device identifier and its first-seen date are kept while the App is offered, so the free trial stays one per device. Because the identifier is hashed we cannot look it up by your name or email; to have it removed, email us from the device and we will explain how to send us the hash shown in the App's support details.</p>
         </section>
 
         <section class="section-card" id="s8">
